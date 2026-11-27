@@ -44,4 +44,8 @@ public class cuentabancaria {
             System.out.println("Saldo insuficinte :(");
             
         }
+        public void mostrarDatos(){
+        System.out.println("El nombre del Titular es:" +Titular);
+        System.out.println("El saldo actual es de:"+Monto);     
+    }
     }
